@@ -67,48 +67,13 @@ Building scalable full-stack applications with React, Next.js, Node.js, TypeScri
 
 ## GitHub Signals
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=KUMARANKIT3012&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="Ankit Kumar stats"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KUMARANKIT3012&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Ankit Kumar top languages"/>
-
 [![GitHub Streak](https://streak-stats.demolab.com?user=KUMARANKIT3012&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
 
 ## Extras
 
-### Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=KUMARANKIT3012&theme=tokyonight&column=6&no-frame=true&margin-w=8" alt="Ankit Kumar trophies"/>
-
-</div>
-
 ### Activity
 
 [![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=KUMARANKIT3012&theme=tokyo-night&hide_border=true&area=true)](https://github-readme-activity-graph.vercel.app/graph?username=KUMARANKIT3012&theme=tokyo-night&hide_border=true&area=true)
-
-### Coding Time
-
-<div align="center">
-
-[![WakaTime](https://github-readme-stats.vercel.app/api/wakatime?username=KUMARANKIT3012&theme=tokyonight&hide_border=true)](https://wakatime.com/@KUMARANKIT3012)
-
-</div>
-
-> Requires a public WakaTime profile
-
-### Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KUMARANKIT3012/KUMARANKIT3012/output/github-contribution-grid-snake-dark.svg">
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/KUMARANKIT3012/KUMARANKIT3012/output/github-contribution-grid-snake.svg">
-</picture>
-
-</div>
-
-> Requires GitHub Actions setup
 
 ## Quote
 
