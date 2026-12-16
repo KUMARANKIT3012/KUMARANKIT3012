@@ -1,86 +1,156 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d1ff,100:0092ff&height=240&section=header&text=Ankit%20Kumar&fontSize=68&fontColor=ffffff&fontAlignY=38&fontStyle=bold&desc=Full-Stack%20Developer&descSize=20&descAlignY=58&descColor=ffffffaa&animation=fadeIn&stroke=ffffff&strokeWidth=2" width="100%" alt="Ankit Kumar banner"/>
-</div>
-
-## Ankit Kumar
-
-**Full-Stack Developer**
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=06b6d4&center=true&vCenter=true&width=640&lines=Building%20scalable%20web%20applications;Open%20to%20thoughtful%20collaboration;Turning%20ideas%20into%20production-ready%20software)](https://git.io/typing-svg)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ankitkumarsist/) [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:ankitkumar16729@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=flat-square&logo=googlechrome&logoColor=white)](https://personal-portfolio-orpin-iota.vercel.app/) ![Profile Views](https://komarev.com/ghpvc/?username=KUMARANKIT3012&color=06b6d4&style=flat-square)
-
-![Always learning. Always building.](https://img.shields.io/badge/%F0%9F%9F%A2%20Always%20learning.%20Always%20building.-06b6d4?style=flat-square) ![Building -&gt; https://personal-portfolio-orpin-iota.vercel.app/](https://img.shields.io/badge/Building%20-%3E%20https%3A%2F%2Fpersonal-portfolio-orpin-iota.vercel.app%2F-6366f1?style=flat-square&logo=github&logoColor=white) ![Chennai](https://img.shields.io/badge/Chennai-333?style=flat-square)
-
-Building scalable full-stack applications with React, Next.js, Node.js, TypeScript, and PostgreSQL. Passionate about clean architecture, system design, AI-powered solutions, and creating software that solves real-world problems.
-
-> Building something interesting? Let's connect: https://personal-portfolio-orpin-iota.vercel.app/
-
-## Snapshot
-
-- ⌖ **Location** · Chennai, Tamil Nadu, India
-- ⌗ **Experience** · Full-Stack Developer building scalable web applications and solving real-world problems through software.
-- ◎ **Education** · B.E. Computer Science & Engineering, Sathyabama Institute of Science and Technology (2024–2028) | CGPA: 9.47
-- ⟳ **Learning** · System Design, AI Engineering, Machine Learning, Cloud Technologies, and Low-Level Design
-- ✦ **Fun fact** · I believe great software comes from clean architecture, thoughtful design, and continuous learning.
-
-## Featured Projects
-
-- [Finance SaaS Platform](https://finance-platform-o5o2.vercel.app) — A production-ready finance SaaS platform featuring secure authentication, Plaid bank integration, subscription billing with Lemon Squeezy, multi-account management, CSV import, and interactive analytics dashboards built with Next.js, TypeScript, Hono, and PostgreSQL.
-
-- [Project Management Platform](https://project-mgt-umber.vercel.app) — A full-stack project management application with multi-workspace support, Kanban boards, Clerk authentication, role-based access control, PostgreSQL, and an AI-powered assistant for project guidance.
-
-- [Jotion – Notion Inspired Workspace](https://note-taking-app-nine-fawn.vercel.app) — A real-time collaborative workspace inspired by Notion with rich-text editing, hierarchical documents, AI assistant, Convex-powered synchronization, and modern UI built with Next.js and TypeScript.
-
-- [Strive Hive – Health Analytics](https://strive-hive-health-analytics-123.vercel.app) — A health analytics platform built alongside published research, helping users make data-driven fitness decisions through interactive dashboards and personalized insights.
-
-- [Portfolio Website](https://personal-portfolio-orpin-iota.vercel.app/) — An immersive 3D developer portfolio built with React, Three.js, React Three Fiber, and Tailwind CSS. Showcases my projects, technical skills, achievements, and interactive animations while delivering a fast, responsive, and engaging user experience.
-
-## Tools I Reach For
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=ts,python,js,cpp,java,html,css,r&theme=dark" alt="Languages"/>
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark" alt="Frontend"/>
-
-**Backend & Databases**
-
-<img src="https://skillicons.dev/icons?i=nodejs,postgres,prisma,express,fastapi,mysql,nestjs,mongodb,redis,supabase,firebase&theme=dark" alt="Backend & Databases"/>
-
-**DevOps & Cloud**
-
-<img src="https://skillicons.dev/icons?i=vercel,githubactions,vscode,git,linux&theme=dark" alt="DevOps & Cloud"/>
-
-**AI / ML**
-
-<img src="https://skillicons.dev/icons?i=tensorflow,pandas,jupyter,numpy&theme=dark" alt="AI / ML"/>
-
-**Custom**
-
-![Three.js](https://img.shields.io/badge/Three.js-111827?style=for-the-badge) ![React Three Fiber (R3F)](https://img.shields.io/badge/React%20Three%20Fiber%20(R3F)-111827?style=for-the-badge) ![Redux Toolkit](https://img.shields.io/badge/Redux%20Toolkit-111827?style=for-the-badge)
-
-## Languages
-- 🇬🇧 **English** · ![Native](https://img.shields.io/badge/-Native-00e87a?style=flat-square)
-
-## GitHub Signals
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=KUMARANKIT3012&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
-
-## Extras
-
-### Activity
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=KUMARANKIT3012&theme=tokyo-night&hide_border=true&area=true)](https://github-readme-activity-graph.vercel.app/graph?username=KUMARANKIT3012&theme=tokyo-night&hide_border=true&area=true)
-
-## Quote
-
-> "Build solutions, not just software."
-
-<div align="center">
-
-<sub>[Open ReadmeForge](https://lebedevnet.github.io/ReadmeForge/) · [Get in touch](https://personal-portfolio-orpin-iota.vercel.app/)</sub>
-
-</div>
+```text
+    ___    _   ____ __ __________   __ ____  ____  ______    ____
+   /   |  / | / / //_//  _/_  __/  / //_/ / / /  |/  /   |  / __ \
+  / /| | /  |/ / ,<   / /  / /    / ,< / / / / /|_/ / /| | / /_/ /
+ / ___ |/ /|  / /| |_/ /  / /    / /| / /_/ / /  / / ___ |/ _, _/
+/_/  |_/_/ |_/_/ |_/___/ /_/    /_/ |_\____/_/  /_/_/  |_/_/ |_|
+ 
+  CS undergrad  |  full-stack builder  |  1,000+ DSA problems in C++
+```
+ 
+<p>
+  <a href="https://www.linkedin.com/in/ankitkumarsist/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://leetcode.com/u/ankitkumarsist/"><b>LeetCode</b></a> &nbsp;·&nbsp;
+  <a href="https://personal-portfolio-orpin-iota.vercel.app/"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="mailto:ankitkumar16729@gmail.com"><b>Email</b></a>
+</p>
+ 
+> **Open to SDE, Backend and Full-Stack internships.** If you are hiring, the fastest way to judge me is to open a live demo below and read the code behind it.
+ 
+---
+ 
+## `$ whoami`
+ 
+```bash
+$ whoami
+ankit-kumar
+ 
+$ cat about.txt
+B.E. Computer Science and Engineering, 2024-2028
+Sathyabama Institute of Science and Technology, Chennai
+Technical Team Lead, Institution of Engineers (India) Student Chapter
+ 
+$ cat now.txt
+shipping full-stack products, practising low-level design in C++,
+and looking for an SDE internship where I can ship to real users
+ 
+$ echo $CGPA
+9.51 / 10    # ranked 11th among 1,700+ B.E. CSE students
+```
+ 
+## `const ankit = { ... }`
+ 
+```ts
+const ankit = {
+  role:      "Software Development Engineer (intern) candidate",
+  degree:    "B.E. Computer Science and Engineering, 2028",
+  cgpa:      9.51,
+  rank:      "11th of 1,700+ in the batch",
+  languages: ["C++", "Java", "Python", "JavaScript", "TypeScript", "SQL"],
+  frontend:  ["React", "Next.js", "Redux Toolkit", "TanStack Query", "Zustand", "Tailwind CSS"],
+  backend:   ["Node.js", "Express.js", "Hono", "REST APIs", "RBAC"],
+  data:      ["PostgreSQL", "MongoDB", "Prisma", "Drizzle", "Convex"],
+  dsa:       { solved: "1,000+", language: "C++", leetcodeContestRating: 1671 },
+  design:    ["OOP", "Low-Level Design", "SOLID principles"],
+  lookingFor: "SDE / Backend / Full-Stack internship",
+};
+```
+ 
+## By the numbers
+ 
+```text
+CGPA                  █████████▌   9.51 / 10
+Class rank            ██████████   11th of 1,700+  (top 1%)
+DSA problems          ▸ 1,000+     solved in C++
+LeetCode contest      ▸ 1671       rating
+Full-stack apps       ▸ 3          built and deployed, all live
+Students mentored     ▸ 150+       through IEEE WIE workshops
+Technical workshops   ▸ 5+         web dev, CP and algorithms
+```
+ 
+---
+ 
+## Projects
+ 
+| Project | What it does | Built with | Links |
+| :-- | :-- | :-- | :-- |
+| **Finance SaaS Platform** | Multi-tenant personal finance product. Link a bank in 3 steps via Plaid and history back-fills on its own. CSV importer takes 1,000+ records per upload. | Next.js, TypeScript, Hono, PostgreSQL, Drizzle, Clerk, Plaid | [Live](https://finance-platform-o5o2.vercel.app/sign-in) · [Code](https://github.com/KUMARANKIT3012/Finance-platform) |
+| **Project Management Platform** | Multi-workspace task boards with 4 role-based access levels, REST APIs for boards, tasks and comments, and a Groq-powered in-app assistant. | React, Node.js, Express, PostgreSQL, Prisma, Redux Toolkit, Clerk | [Live](https://project-mgt-umber.vercel.app/) · [Code](https://github.com/KUMARANKIT3012/Project-Management) |
+| **Jotion** | Real-time document workspace with a nested document tree. Open sessions stay in sync within about a second. Publish, unpublish, archive and restore. | Next.js, TypeScript, Convex, Clerk, BlockNote | [Live](https://note-taking-app-nine-fawn.vercel.app/) · [Code](https://github.com/KUMARANKIT3012/Jotion) |
+ 
+<details>
+<summary><b>What I would point a reviewer to in each project</b></summary>
+ 
+<br>
+ 
+- **Finance SaaS:** tenant isolation. Every record is scoped to its own account through Clerk auth and PostgreSQL.
+- **Project Management:** the permission model. Assignments, deadlines and 4 access levels across 3 task stages.
+- **Jotion:** the sync layer on Convex and the archive and restore flow that makes deletes recoverable.
+ 
+</details>
+ 
+---
+ 
+## Research
+ 
+**Strive Hive: Application for Data-Driven Health and Fitness Decision Making**
+Co-authored and presented at ComSIA-2026, University of Delhi (March 2026). [Read the paper on SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6440618)
+ 
+## Credentials
+ 
+<details>
+<summary><b>Certifications and awards</b></summary>
+ 
+<br>
+ 
+| | |
+| :-- | :-- |
+| **Machine Learning Specialization** | DeepLearning.AI and Stanford Online, Coursera. [Certificate](https://www.coursera.org/account/accomplishments/specialization/FTU51N5IQOKC) |
+| **McKinsey Forward Program** | McKinsey and Company, Dec 2026. [Badge](https://www.credly.com/badges/cc85c92a-d4d9-4415-a080-8157f9012b90) |
+| **Agentblazer Champion 2026** | Salesforce Trailhead, AI and Agentforce, Dec 2026 |
+| **Chancellor's Scholarship (2026)** | Ranked 11th among 1,700+ B.E. Computer Science students through semester 4 |
+| **Luminary Award** | 2024-25 and 2025-26, Sathyabama Institute |
+ 
+</details>
+ 
+<details>
+<summary><b>Leadership</b></summary>
+ 
+<br>
+ 
+- **Technical Team Lead**, Institution of Engineers (India) Student Chapter, Sathyabama (present)
+- **Executive Committee Member**, IEEE Women in Engineering, Sathyabama (Jul 2025 - Feb 2026). Ran 5+ technical workshops on web development, competitive programming and algorithms, mentored 150+ students, and coordinated speakers and logistics for audiences of 100+. Received a Certificate of Recognition.
+ 
+</details>
+ 
+<details>
+<summary><b>Full tech stack</b></summary>
+ 
+<br>
+ 
+| | |
+| :-- | :-- |
+| **Languages** | C++, Java, Python, JavaScript, TypeScript, SQL |
+| **Frontend** | React, Next.js, Redux Toolkit, TanStack Query, Zustand, Tailwind CSS |
+| **Backend** | Node.js, Express.js, Hono, REST APIs, Authentication, RBAC |
+| **Databases and ORMs** | PostgreSQL, MongoDB, Prisma, Drizzle |
+| **Tools** | Git, GitHub, Linux, Postman, Vercel |
+| **CS fundamentals** | DSA, OOP, DBMS, Operating Systems, Computer Networks, Low-Level Design, SOLID |
+ 
+</details>
+ 
+---
+ 
+## Say hello
+ 
+```text
+┌──────────────────────────────────────────────────────────────┐
+│  email      ankitkumar16729@gmail.com                        │
+│  linkedin   linkedin.com/in/ankitkumarsist                   │
+│  leetcode   leetcode.com/u/ankitkumarsist                    │
+│  portfolio  personal-portfolio-orpin-iota.vercel.app         │
+└──────────────────────────────────────────────────────────────┘
+```
+ 
+<sub>Last updated Dec 2026</sub>
+ 
